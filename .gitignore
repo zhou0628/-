@@ -1,0 +1,6 @@
+Objects/
+Listings/
+.vscode/
+*.uvgui.*
+*.uvopt
+*.uvgui
